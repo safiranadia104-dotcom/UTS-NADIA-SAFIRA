@@ -1,0 +1,737 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nada Mart - Belanja Mudah dan Murah</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- HEADER & NAVIGASI -->
+    <header>
+      <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top">
+        <div class="container">
+          <a class="navbar-brand" href="#" onclick="showPage('beranda')">
+            <i class="fas fa-shopping-cart me-2"></i>NADA MART
+          </a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto align-items-center">
+              <li class="nav-item">
+                <a class="nav-link active" href="#" onclick="showPage('beranda')" id="nav-beranda">Beranda</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#" onclick="showPage('produk')" id="nav-produk">Produk</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#" onclick="showPage('promo')" id="nav-promo">Promo</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#" onclick="showPage('kontak')" id="nav-kontak">Kontak</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Lainnya</a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#" onclick="showPage('faq')">FAQ</a></li>
+                  <li><a class="dropdown-item" href="#" onclick="showPage('tim')">Tim Kami</a></li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- ================= HALAMAN BERANDA ================= -->
+      <section id="beranda" class="page-section active">
+        <div class="promo-strip">
+          <div class="container">
+            <div class="row text-center">
+              <div class="col-6 col-md-3 promo-strip-item"><i class="fas fa-percent me-2"></i>Diskon 10%</div>
+              <div class="col-6 col-md-3 promo-strip-item"><i class="fas fa-gift me-2"></i>Beli 2 Gratis 1</div>
+              <div class="col-6 col-md-3 promo-strip-item"><i class="fas fa-coins me-2"></i>Cashback 20%</div>
+              <div class="col-6 col-md-3 promo-strip-item"><i class="fas fa-star me-2"></i>Promo Spesial Hari Ini</div>
+            </div>
+          </div>
+        </div>
+
+        <section class="hero-section">
+          <div class="container">
+            <div class="row align-items-center">
+              <div class="col-md-6 mb-4 mb-md-0">
+                <h1 class="hero-title">Belanja Mudah, <span>Harga Bersahabat</span></h1>
+                <p class="lead text-muted mb-4">
+                  Temukan berbagai kebutuhan harian Anda dengan kualitas terbaik dan harga yang paling terjangkau di
+                  Nada Mart.
+                </p>
+                <a href="#" onclick="showPage('produk')" class="btn btn-pink btn-lg"
+                  >Lihat Produk <i class="fas fa-arrow-right ms-2"></i
+                ></a>
+              </div>
+              <div class="col-md-6 text-center">
+                <img src="assets/toko.png" alt="Nada Mart Store" class="img-fluid rounded-3 shadow" />
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="py-5 bg-light">
+          <div class="container">
+            <h2 class="text-center mb-4 fw-bold text-primary">Produk Populer</h2>
+            <div class="row g-4">
+              <div class="col-md-4">
+                <div class="produk-card h-100">
+                  <img src="assets/beras.jpg" class="produk-img" alt="Produk" />
+                  <div class="card-body text-center">
+                    <h5 class="card-title fw-bold">Beras Premium 5kg</h5>
+                    <p class="card-text text-danger fw-bold">Rp 65.000</p>
+                    <button class="btn btn-pink w-100">Beli</button>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="produk-card h-100">
+                  <img src="assets/minyak.jpg" class="produk-img" alt="Produk" />
+                  <div class="card-body text-center">
+                    <h5 class="card-title fw-bold">Minyak Goreng 2L</h5>
+                    <p class="card-text text-danger fw-bold">Rp 38.000</p>
+                    <button class="btn btn-pink w-100">Beli</button>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="produk-card h-100">
+                  <img src="assets/sabun cair.jpg" class="produk-img" alt="Produk" />
+                  <div class="card-body text-center">
+                    <h5 class="card-title fw-bold">Sabun Mandi Cair</h5>
+                    <p class="card-text text-danger fw-bold">Rp 25.000</p>
+                    <button class="btn btn-pink w-100">Beli</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <!-- ================= HALAMAN PRODUK ================= -->
+      <section id="produk" class="page-section">
+        <div class="bg-light py-3 border-bottom">
+          <div class="container">
+            <nav aria-label="breadcrumb">
+              <ol class="breadcrumb mb-0">
+                <li class="breadcrumb-item">
+                  <a href="#" onclick="showPage('beranda')" class="text-decoration-none">Beranda</a>
+                </li>
+                <li class="breadcrumb-item active" aria-current="page">Produk</li>
+              </ol>
+            </nav>
+          </div>
+        </div>
+
+        <div class="container py-5">
+          <div class="row">
+            <aside class="col-md-3 mb-4">
+              <div class="sidebar">
+                <h5 class="fw-bold mb-3">Kategori</h5>
+                <ul class="list-group list-group-flush mb-4" id="categoryList">
+                  <li
+                    class="list-group-item active bg-primary border-0"
+                    data-category="all"
+                    onclick="filterByCategory('all')"
+                  >
+                    Semua Produk
+                  </li>
+                  <li class="list-group-item" data-category="makanan" onclick="filterByCategory('makanan')">
+                    Makanan & Minuman
+                  </li>
+                  <li class="list-group-item" data-category="rumah" onclick="filterByCategory('rumah')">
+                    Kebutuhan Rumah
+                  </li>
+                  <li class="list-group-item" data-category="perawatan" onclick="filterByCategory('perawatan')">
+                    Perawatan Diri
+                  </li>
+                </ul>
+
+                <h5 class="fw-bold mb-3">Filter Harga</h5>
+                <input
+                  type="range"
+                  class="form-range mb-2"
+                  min="0"
+                  max="1000000"
+                  id="priceRange"
+                  oninput="updatePriceLabel(this.value)"
+                />
+                <div class="d-flex justify-content-between text-muted small mb-4">
+                  <span>Rp 0</span>
+                  <span id="priceLabel">Rp 1.000.000</span>
+                </div>
+
+                <h5 class="fw-bold mb-3">Urutkan</h5>
+                <select class="form-select" id="sortSelect" onchange="sortProducts()">
+                  <option value="default">Terbaru</option>
+                  <option value="low">Harga: Rendah ke Tinggi</option>
+                  <option value="high">Harga: Tinggi ke Rendah</option>
+                  <option value="name">Nama Produk (A-Z)</option>
+                </select>
+              </div>
+            </aside>
+
+            <div class="col-md-9">
+              <div class="d-flex justify-content-between align-items-center mb-4">
+                <h2 class="h4 fw-bold mb-0">SEMUA PRODUK</h2>
+                <span class="text-muted" id="productCount">Menampilkan 1–6 dari 18 produk</span>
+              </div>
+
+              <div class="row g-4" id="productGrid"></div>
+
+              <nav class="mt-5">
+                <ul class="pagination justify-content-center" id="pagination"></ul>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= HALAMAN PROMO ================= -->
+      <section id="promo" class="page-section">
+        <div class="promo-strip">
+          <div class="container">
+            <div class="row text-center">
+              <div class="col-6 col-md-3 promo-strip-item">
+                <i class="fas fa-percent me-2"></i>Diskon 10% semua produk
+              </div>
+              <div class="col-6 col-md-3 promo-strip-item"><i class="fas fa-gift me-2"></i>Beli 2 gratis 1</div>
+              <div class="col-6 col-md-3 promo-strip-item"><i class="fas fa-coins me-2"></i>Cashback 20%</div>
+              <div class="col-6 col-md-3 promo-strip-item"><i class="fas fa-star me-2"></i>Promo spesial hari ini</div>
+            </div>
+          </div>
+        </div>
+
+        <section class="bg-primary text-white py-5 text-center">
+          <div class="container">
+            <h1 class="fw-bold">Promo Spesial untuk Anda!</h1>
+            <p class="lead">Dapatkan penawaran terbaik dan diskon eksklusif hanya di Nada Mart setiap harinya.</p>
+            <img src="assets/promo.png" class="img-fluid rounded-3 mt-3 shadow" alt="Banner Promo" />
+          </div>
+        </section>
+
+        <section class="py-5">
+          <div class="container">
+            <h2 class="text-center mb-4 fw-bold text-primary">Semua Promo</h2>
+            <div class="row g-4">
+              <div class="col-md-4">
+                <div class="promo-card h-100 p-4 text-center">
+                  <span class="badge bg-danger mb-3 px-3 py-2">Diskon 10%</span>
+                  <h5 class="fw-bold">Potongan Harga Semua Produk</h5>
+                  <p class="text-muted small">Berlaku untuk semua kategori produk tanpa minimal belanja.</p>
+                  <p class="text-primary fw-bold small"><i class="far fa-clock me-1"></i> Periode: 1 - 30 Juni 2026</p>
+                  <button class="btn btn-outline-primary w-100">Lihat Detail</button>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="promo-card h-100 p-4 text-center">
+                  <span class="badge bg-success mb-3 px-3 py-2">Beli 2 Gratis 1</span>
+                  <h5 class="fw-bold">Paket Hemat Kebutuhan Rumah</h5>
+                  <p class="text-muted small">Beli 2 produk kebutuhan rumah, dapatkan 1 produk gratis pilihan.</p>
+                  <p class="text-primary fw-bold small"><i class="far fa-clock me-1"></i> Periode: 10 - 20 Juni 2026</p>
+                  <button class="btn btn-outline-primary w-100">Lihat Detail</button>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="promo-card h-100 p-4 text-center">
+                  <span class="badge bg-warning text-dark mb-3 px-3 py-2">Cashback 20%</span>
+                  <h5 class="fw-bold">Cashback Saldo E-Wallet</h5>
+                  <p class="text-muted small">Bayar menggunakan e-wallet tertentu dan dapatkan cashback langsung.</p>
+                  <p class="text-primary fw-bold small">
+                    <i class="far fa-clock me-1"></i> Periode: Setiap Akhir Pekan
+                  </p>
+                  <button class="btn btn-outline-primary w-100">Lihat Detail</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="py-5 bg-light">
+          <div class="container">
+            <div class="promo-card p-5 text-center border-danger border-2">
+              <h2 class="fw-bold text-danger mb-3">Promo Spesial Hari Ini 🔥</h2>
+              <p class="lead mb-4">
+                Stok terbatas! Jangan sampai kehabisan penawaran terbaik yang hanya berlaku selama 24 jam.
+              </p>
+              <button class="btn btn-pink btn-lg" onclick="showPage('produk')">
+                Belanja Sekarang <i class="fas fa-shopping-bag ms-2"></i>
+              </button>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <!-- ================= HALAMAN KONTAK ================= -->
+      <section id="kontak" class="page-section">
+        <div class="container py-5">
+          <h2 class="text-center mb-5 fw-bold text-primary">Hubungi Kami</h2>
+          <div class="row g-4">
+            <div class="col-md-4">
+              <div class="card border-0 shadow-sm p-4 h-100">
+                <h4 class="fw-bold mb-4">Kirim Pesan</h4>
+                <form id="contactForm" onsubmit="handleContactSubmit(event)">
+                  <div class="mb-3">
+                    <label class="form-label">Nama Lengkap</label>
+                    <input type="text" class="form-control" placeholder="Nama Lengkap" required />
+                  </div>
+                  <div class="mb-3">
+                    <label class="form-label">Email</label>
+                    <input type="email" class="form-control" placeholder="Email" required />
+                  </div>
+                  <div class="mb-3">
+                    <label class="form-label">No. Telepon</label>
+                    <input type="tel" class="form-control" placeholder="No. Telepon" required />
+                  </div>
+                  <div class="mb-3">
+                    <label class="form-label">Pesan</label>
+                    <textarea class="form-control" rows="4" placeholder="Pesan Anda" required></textarea>
+                  </div>
+                  <button type="submit" class="btn btn-pink w-100">Kirim Pesan</button>
+                </form>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="h-100 d-flex flex-column justify-content-center ps-md-4">
+                <h4 class="fw-bold mb-4">Informasi Kontak</h4>
+                <div class="contact-info-item">
+                  <i class="fas fa-map-marker-alt"></i>
+                  <div>
+                    <h6 class="fw-bold mb-1">Alamat</h6>
+                    <p class="text-muted mb-0">Rukoh, Kec. Syiah Kuala, Kota Banda Aceh, Aceh 00000</p>
+                  </div>
+                </div>
+                <div class="contact-info-item">
+                  <i class="fas fa-envelope"></i>
+                  <div>
+                    <h6 class="fw-bold mb-1">Email</h6>
+                    <p class="text-muted mb-0">info@nadamart.com</p>
+                  </div>
+                </div>
+                <div class="contact-info-item">
+                  <i class="fas fa-phone-alt"></i>
+                  <div>
+                    <h6 class="fw-bold mb-1">Telepon</h6>
+                    <p class="text-muted mb-0">082370816157</p>
+                  </div>
+                </div>
+                <div class="contact-info-item">
+                  <i class="fas fa-clock"></i>
+                  <div>
+                    <h6 class="fw-bold mb-1">Jam Operasional</h6>
+                    <p class="text-muted mb-0">08.00 – 21.00 WIB</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="h-100">
+                <img
+                  src="assets/toko.png"
+                  alt="Toko Nada Mart"
+                  class="img-fluid rounded-3 shadow w-100 h-100 object-fit-cover"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= HALAMAN FAQ ================= -->
+      <section id="faq" class="page-section">
+        <div class="container py-5">
+          <h2 class="text-center mb-5 fw-bold text-primary">Frequently Asked Questions (FAQ)</h2>
+          <div class="row justify-content-center">
+            <div class="col-md-8">
+              <div class="accordion" id="faqAccordion">
+                <div class="accordion-item mb-3 border-0 shadow-sm">
+                  <h2 class="accordion-header">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                      <strong>Bagaimana cara berbelanja di Nada Mart?</strong>
+                    </button>
+                  </h2>
+                  <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                      Anda cukup memilih produk yang diinginkan, klik tombol "Beli", dan ikuti petunjuk selanjutnya
+                      untuk menyelesaikan pembelian.
+                    </div>
+                  </div>
+                </div>
+                <div class="accordion-item mb-3 border-0 shadow-sm">
+                  <h2 class="accordion-header">
+                    <button
+                      class="accordion-button collapsed"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#faq2"
+                    >
+                      <strong>Apakah ada biaya pengiriman?</strong>
+                    </button>
+                  </h2>
+                  <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                      Biaya pengiriman tergantung pada lokasi Anda. Untuk pembelian di atas Rp 200.000, kami menyediakan
+                      gratis ongkir untuk area tertentu.
+                    </div>
+                  </div>
+                </div>
+                <div class="accordion-item mb-3 border-0 shadow-sm">
+                  <h2 class="accordion-header">
+                    <button
+                      class="accordion-button collapsed"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#faq3"
+                    >
+                      <strong>Bagaimana cara menggunakan promo?</strong>
+                    </button>
+                  </h2>
+                  <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                      Promo akan otomatis diterapkan saat Anda berbelanja sesuai dengan ketentuan yang berlaku. Lihat
+                      halaman Promo untuk detail lebih lanjut.
+                    </div>
+                  </div>
+                </div>
+                <div class="accordion-item mb-3 border-0 shadow-sm">
+                  <h2 class="accordion-header">
+                    <button
+                      class="accordion-button collapsed"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#faq4"
+                    >
+                      <strong>Apakah produk yang dijual asli?</strong>
+                    </button>
+                  </h2>
+                  <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                      Ya, semua produk yang dijual di Nada Mart adalah produk asli dan berkualitas. Kami hanya bekerja
+                      sama dengan supplier terpercaya.
+                    </div>
+                  </div>
+                </div>
+                <div class="accordion-item mb-3 border-0 shadow-sm">
+                  <h2 class="accordion-header">
+                    <button
+                      class="accordion-button collapsed"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#faq5"
+                    >
+                      <strong>Bagaimana cara menghubungi customer service?</strong>
+                    </button>
+                  </h2>
+                  <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                      Anda dapat menghubungi kami melalui halaman Kontak, email di info@nadamart.com, atau telepon di
+                      0812-3456-7890.
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= HALAMAN TIM KAMI ================= -->
+      <section id="tim" class="page-section">
+        <div class="container py-5">
+          <h2 class="text-center mb-5 fw-bold text-primary">Tim Kami</h2>
+          <p class="text-center text-muted mb-5">Kenali lebih dekat tim profesional di balik Nada Mart</p>
+          <div class="row g-4">
+            <div class="col-md-4">
+              <div class="produk-card h-100 p-4 text-center">
+                <img
+                  src="https://placehold.co/200x200/0d6efd/ffffff?text=CEO"
+                  class="rounded-circle mb-3 mx-auto d-block"
+                  alt="CEO"
+                />
+                <h5 class="fw-bold">Nadia Safira</h5>
+                <p class="text-primary fw-bold">Chief Executive Officer</p>
+                <p class="text-muted small">
+                  Memimpin visi dan strategi perusahaan dengan pengalaman lebih dari 1 tahun di industri retail.
+                </p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="produk-card h-100 p-4 text-center">
+                <img
+                  src="https://placehold.co/200x200/e83e8c/ffffff?text=CTO"
+                  class="rounded-circle mb-3 mx-auto d-block"
+                  alt="CTO"
+                />
+                <h5 class="fw-bold">Fardanil Atqa</h5>
+                <p class="text-primary fw-bold">Chief Technology Officer</p>
+                <p class="text-muted small">
+                  Mengembangkan teknologi dan platform digital Nada Mart untuk pengalaman belanja yang lebih baik.
+                </p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="produk-card h-100 p-4 text-center">
+                <img
+                  src="https://placehold.co/200x200/28a745/ffffff?text=CMO"
+                  class="rounded-circle mb-3 mx-auto d-block"
+                  alt="CMO"
+                />
+                <h5 class="fw-bold">Nurul Alfiani</h5>
+                <p class="text-primary fw-bold">Chief Marketing Officer</p>
+                <p class="text-muted small">
+                  Merancang strategi pemasaran dan promosi untuk menjangkau lebih banyak pelanggan.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= HALAMAN TENTANG KAMI ================= -->
+      <section id="tentang" class="page-section">
+        <div class="container py-5">
+          <h2 class="text-center mb-5 fw-bold text-primary">Tentang Kami</h2>
+          <div class="row align-items-center">
+            <div class="col-md-6 mb-4">
+              <img src="assets/kami.jpeg" class="img-fluid rounded-3 shadow" alt="Tentang Kami" />
+            </div>
+            <div class="col-md-6">
+              <h3 class="fw-bold mb-3">Selamat Datang di Nada Mart</h3>
+              <p class="text-muted">
+                Nada Mart adalah platform belanja online yang menyediakan berbagai kebutuhan harian dengan harga
+                bersahabat dan kualitas terjamin. Kami berkomitmen untuk memberikan pengalaman belanja yang mudah,
+                cepat, dan menyenangkan bagi seluruh pelanggan.
+              </p>
+              <p class="text-muted">
+                Didirikan pada tahun 2020, Nada Mart telah melayani ribuan pelanggan di seluruh Indonesia dengan
+                berbagai produk pilihan dari kategori makanan, kebutuhan rumah tangga, hingga perawatan diri.
+              </p>
+              <div class="row mt-4">
+                <div class="col-4 text-center">
+                  <h4 class="fw-bold text-primary">1000+</h4>
+                  <p class="small text-muted">Produk</p>
+                </div>
+                <div class="col-4 text-center">
+                  <h4 class="fw-bold text-primary">5000+</h4>
+                  <p class="small text-muted">Pelanggan</p>
+                </div>
+                <div class="col-4 text-center">
+                  <h4 class="fw-bold text-primary">99%</h4>
+                  <p class="small text-muted">Kepuasan</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= HALAMAN CARA BELANJA ================= -->
+      <section id="cara-belanja" class="page-section">
+        <div class="container py-5">
+          <h2 class="text-center mb-5 fw-bold text-primary">Cara Belanja</h2>
+          <div class="row g-4">
+            <div class="col-md-3">
+              <div class="produk-card h-100 p-4 text-center">
+                <div
+                  class="bg-primary text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3"
+                  style="width: 60px; height: 60px; font-size: 1.5rem; font-weight: bold"
+                >
+                  1
+                </div>
+                <h5 class="fw-bold">Pilih Produk</h5>
+                <p class="text-muted small">Jelajahi katalog produk kami dan pilih barang yang Anda butuhkan.</p>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div class="produk-card h-100 p-4 text-center">
+                <div
+                  class="bg-primary text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3"
+                  style="width: 60px; height: 60px; font-size: 1.5rem; font-weight: bold"
+                >
+                  2
+                </div>
+                <h5 class="fw-bold">Tambah ke Keranjang</h5>
+                <p class="text-muted small">Klik tombol "Beli" untuk menambahkan produk ke keranjang belanja.</p>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div class="produk-card h-100 p-4 text-center">
+                <div
+                  class="bg-primary text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3"
+                  style="width: 60px; height: 60px; font-size: 1.5rem; font-weight: bold"
+                >
+                  3
+                </div>
+                <h5 class="fw-bold">Checkout</h5>
+                <p class="text-muted small">Lakukan checkout dan pilih metode pembayaran yang tersedia.</p>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div class="produk-card h-100 p-4 text-center">
+                <div
+                  class="bg-primary text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3"
+                  style="width: 60px; height: 60px; font-size: 1.5rem; font-weight: bold"
+                >
+                  4
+                </div>
+                <h5 class="fw-bold">Terima Pesanan</h5>
+                <p class="text-muted small">Pesanan akan dikirim ke alamat Anda dalam waktu 1-3 hari kerja.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= HALAMAN KEBIJAKAN PRIVASI ================= -->
+      <section id="kebijakan" class="page-section">
+        <div class="container py-5">
+          <h2 class="text-center mb-5 fw-bold text-primary">Kebijakan Privasi</h2>
+          <div class="row justify-content-center">
+            <div class="col-md-8">
+              <div class="produk-card p-4">
+                <h4 class="fw-bold mb-3">1. Pengumpulan Informasi</h4>
+                <p class="text-muted">
+                  Kami mengumpulkan informasi yang Anda berikan saat mendaftar, berbelanja, atau menghubungi kami,
+                  termasuk nama, email, alamat, dan nomor telepon.
+                </p>
+
+                <h4 class="fw-bold mb-3 mt-4">2. Penggunaan Informasi</h4>
+                <p class="text-muted">
+                  Informasi yang dikumpulkan digunakan untuk memproses pesanan, memberikan layanan pelanggan, dan
+                  mengirim informasi promosi (dengan persetujuan Anda).
+                </p>
+
+                <h4 class="fw-bold mb-3 mt-4">3. Perlindungan Data</h4>
+                <p class="text-muted">
+                  Kami menggunakan teknologi keamanan terkini untuk melindungi data pribadi Anda dari akses yang tidak
+                  sah.
+                </p>
+
+                <h4 class="fw-bold mb-3 mt-4">4. Berbagi Informasi</h4>
+                <p class="text-muted">
+                  Kami tidak menjual atau menyewakan informasi pribadi Anda kepada pihak ketiga tanpa persetujuan Anda.
+                </p>
+
+                <h4 class="fw-bold mb-3 mt-4">5. Cookie</h4>
+                <p class="text-muted">
+                  Website kami menggunakan cookie untuk meningkatkan pengalaman pengguna. Anda dapat mengatur browser
+                  untuk menolak cookie jika diinginkan.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= HALAMAN SYARAT & KETENTUAN ================= -->
+      <section id="syarat" class="page-section">
+        <div class="container py-5">
+          <h2 class="text-center mb-5 fw-bold text-primary">Syarat & Ketentuan</h2>
+          <div class="row justify-content-center">
+            <div class="col-md-8">
+              <div class="produk-card p-4">
+                <h4 class="fw-bold mb-3">1. Penerimaan Syarat</h4>
+                <p class="text-muted">
+                  Dengan menggunakan website Nada Mart, Anda menyetujui untuk terikat dengan syarat dan ketentuan ini.
+                </p>
+
+                <h4 class="fw-bold mb-3 mt-4">2. Akun Pengguna</h4>
+                <p class="text-muted">
+                  Anda bertanggung jawab untuk menjaga kerahasiaan akun dan kata sandi Anda. Semua aktivitas yang
+                  terjadi di bawah akun Anda menjadi tanggung jawab Anda.
+                </p>
+
+                <h4 class="fw-bold mb-3 mt-4">3. Pesanan dan Pembayaran</h4>
+                <p class="text-muted">
+                  Semua pesanan tunduk pada ketersediaan produk. Kami berhak untuk menolak atau membatalkan pesanan jika
+                  terdapat kesalahan harga atau informasi produk.
+                </p>
+
+                <h4 class="fw-bold mb-3 mt-4">4. Pengiriman</h4>
+                <p class="text-muted">
+                  Waktu pengiriman dapat bervariasi tergantung lokasi. Kami tidak bertanggung jawab atas keterlambatan
+                  yang disebabkan oleh pihak ketiga (kurir).
+                </p>
+
+                <h4 class="fw-bold mb-3 mt-4">5. Pengembalian Produk</h4>
+                <p class="text-muted">
+                  Produk dapat dikembalikan dalam waktu 7 hari jika terdapat kerusakan atau ketidaksesuaian dengan
+                  deskripsi.
+                </p>
+
+                <h4 class="fw-bold mb-3 mt-4">6. Perubahan Syarat</h4>
+                <p class="text-muted">
+                  Kami berhak untuk mengubah syarat dan ketentuan ini kapan saja. Perubahan akan efektif segera setelah
+                  dipublikasikan di website.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-md-3">
+            <h5 class="fw-bold text-white mb-3"><i class="fas fa-shopping-cart me-2"></i>NADA MART</h5>
+            <p class="small text-muted">
+              Belanja mudah, harga bersahabat. Solusi kebutuhan harian keluarga Anda dengan kualitas terbaik.
+            </p>
+          </div>
+          <div class="col-md-3">
+            <h6 class="fw-bold text-white mb-3">Navigasi</h6>
+            <ul class="list-unstyled">
+              <li class="mb-2"><a href="#" onclick="showPage('beranda')">Beranda</a></li>
+              <li class="mb-2"><a href="#" onclick="showPage('produk')">Produk</a></li>
+              <li class="mb-2"><a href="#" onclick="showPage('promo')">Promo</a></li>
+              <li class="mb-2"><a href="#" onclick="showPage('kontak')">Kontak</a></li>
+            </ul>
+          </div>
+          <div class="col-md-3">
+            <h6 class="fw-bold text-white mb-3">Informasi</h6>
+            <ul class="list-unstyled">
+              <li class="mb-2"><a href="#" onclick="showPage('tentang')">Tentang Kami</a></li>
+              <li class="mb-2"><a href="#" onclick="showPage('cara-belanja')">Cara Belanja</a></li>
+              <li class="mb-2"><a href="#" onclick="showPage('kebijakan')">Kebijakan Privasi</a></li>
+              <li class="mb-2"><a href="#" onclick="showPage('syarat')">Syarat & Ketentuan</a></li>
+            </ul>
+          </div>
+          <div class="col-md-3">
+            <h6 class="fw-bold text-white mb-3">Ikuti Kami</h6>
+            <div class="d-flex gap-3 mb-3">
+              <a href="https://www.instagram.com" class="fs-4 text-white"><i class="fab fa-instagram"></i></a>
+              <a href="https://www.tiktok.com" class="fs-4 text-white"><i class="fab fa-tiktok"></i></a>
+            </div>
+            <p class="small text-muted mb-1">
+              <i class="fas fa-map-marker-alt me-2"></i>Rukoh, Kec. Syiah Kuala, Kota Banda Aceh, Aceh 00000
+            </p>
+            <p class="small text-muted mb-1"><i class="fas fa-phone me-2"></i>082370816157</p>
+            <p class="small text-muted"><i class="fas fa-envelope me-2"></i>info@nadamart.com</p>
+          </div>
+        </div>
+      </div>
+      <div class="copyright">
+        <div class="container">&copy; 2026 Nada Mart. Hak Cipta Dilindungi.</div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
